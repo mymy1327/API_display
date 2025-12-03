@@ -1,5 +1,5 @@
 const ACCESS_KEY = "e0e6f67d290f588bf2b1b853ee40663e";
-const locationQuery = "Helsinki";
+const locationQuery = "Riihimäki";
 const units = "m";
 
 const endpoint = `http://api.weatherstack.com/current?access_key=${ACCESS_KEY}&query=${locationQuery}&units=${units}`;
